@@ -23,7 +23,7 @@ export default function OrderBanner() {
           {t('orderBanner.description')}
         </p>
         <a
-          href="https://order-ngay.com/order/song-linh-bistro"
+          href="https://songlinhorder.netlify.app"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 bg-leaf hover:bg-leaf-light text-white font-bold px-10 py-5 rounded-full text-lg transition-all hover:shadow-2xl hover:shadow-leaf/30 hover:-translate-y-1"

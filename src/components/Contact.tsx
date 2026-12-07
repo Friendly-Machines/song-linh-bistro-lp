@@ -95,7 +95,7 @@ export default function Contact() {
             {/* Social / Order links */}
             <div className="pt-4 flex flex-col sm:flex-row gap-3">
               <a
-                href="https://order-ngay.com/order/song-linh-bistro"
+                href="https://songlinhorder.netlify.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-forest hover:bg-forest-dark text-white font-semibold px-6 py-3.5 rounded-full text-center transition-all hover:shadow-lg"

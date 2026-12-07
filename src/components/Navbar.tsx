@@ -16,7 +16,7 @@ export default function Navbar() {
 
   const navLinks: { label: string; href: string; external?: boolean }[] = [
     { label: t('nav.about'), href: '#about' },
-    { label: t('nav.menu'), href: 'https://order-ngay.com/order/song-linh-bistro', external: true },
+    { label: t('nav.menu'), href: 'https://songlinhorder.netlify.app', external: true },
     { label: t('nav.reviews'), href: '#reviews' },
     { label: t('nav.tdee'), href: '#tdee' },
     { label: t('nav.contact'), href: '#contact' },
@@ -54,7 +54,7 @@ export default function Navbar() {
           ))}
           <LanguageSwitcher scrolled={scrolled} />
           <a
-            href="https://order-ngay.com/order/song-linh-bistro"
+            href="https://songlinhorder.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-leaf hover:bg-leaf-light text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-all hover:shadow-lg"
@@ -95,7 +95,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://order-ngay.com/order/song-linh-bistro"
+            href="https://songlinhorder.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-leaf hover:bg-leaf-light text-white font-semibold px-5 py-3 rounded-full text-center transition-all"

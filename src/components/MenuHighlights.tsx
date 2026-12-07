@@ -31,7 +31,7 @@ export default function MenuHighlights() {
         {/* CTA above grid */}
         <div className="text-center mb-16 fade-up">
           <a
-            href="https://order-ngay.com/order/song-linh-bistro"
+            href="https://songlinhorder.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-forest hover:bg-forest-dark text-white font-semibold px-8 py-3.5 rounded-full transition-all hover:shadow-lg"
@@ -45,7 +45,7 @@ export default function MenuHighlights() {
           {categoryData.map((cat, i) => (
             <a
               key={cat.nameKey}
-              href="https://order-ngay.com/order/song-linh-bistro"
+              href="https://songlinhorder.netlify.app"
               target="_blank"
               rel="noopener noreferrer"
               className="fade-up group relative rounded-3xl overflow-hidden aspect-[4/3] cursor-pointer"

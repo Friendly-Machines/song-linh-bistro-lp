@@ -51,7 +51,7 @@ export default function Hero() {
             {t('hero.calorieTitle')}
           </a>
           <a
-            href="https://order-ngay.com/order/song-linh-bistro"
+            href="https://songlinhorder.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
             className="order-1 sm:order-2 group bg-leaf hover:bg-leaf-light text-white font-semibold px-8 py-3.5 rounded-full text-lg transition-all hover:shadow-xl hover:shadow-leaf/30 hover:-translate-y-0.5"

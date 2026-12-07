@@ -16,7 +16,7 @@ export default function Footer() {
           {/* Links */}
           <div className="flex items-center gap-6 text-sm">
             <a
-              href="https://order-ngay.com/order/song-linh-bistro"
+              href="https://songlinhorder.netlify.app"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
